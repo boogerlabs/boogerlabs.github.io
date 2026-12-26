@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://boogerlabs.zipi.live/sitemap.xml
